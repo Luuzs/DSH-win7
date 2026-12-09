@@ -12,6 +12,10 @@
 | Word、PowerPoint、Excel 和 PDF 生成 | [文档生成器](intranet/templates/tools/make-documents.py) 和 [本地 MCP 工具](intranet/templates/tools/office-tool.py) |
 | 手动打开虚拟机、保存修改、交换文件 | [桌面播放器启动源码](player) |
 
+### CFH Win7 便携版 2026.12.08.9
+
+[查看便携版源码、构建入口和校验值](cfh-win7/README.md)。本节对应员工 ZIP。从已发布的基础包装配，目标为 Windows 7 SP1 x64，普通用户在可写目录解压后运行。下文保留原 DSH 内网桌面的全源码构建说明。
+
 ### 构建及审查
 
 在 Windows 10/11 x64 构建机准备 Python 3.11 或更新版本、Node.js 24、pnpm 11.28.5、Visual Studio C++ Build Tools 及 Windows SDK。目标机为 Windows 7 SP1 x64。以下 PowerShell 示例使用文档保留地址，部署时填入本单位的模型 IPv4、端口和模型名。
